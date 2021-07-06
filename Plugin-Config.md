@@ -1,0 +1,65 @@
+## About
+The plugin config is used to enable/disable features of the plugin, allowing you to tune DecorHeads to your perfect use case! This can be done via modifying config.yml in `plugins/DecorHeads`, or via using the `/dhconfig` command in-game.
+
+All of the settings are listed below, along with the supported values and a short description detailing their use!
+
+## Settings
+
+### plugin-enabled  
+Values: _true, false_  
+
+Description: Global plugin toggle, this will prevent any heads from dropping, and attempting to craft a head will fail, however commands can still be used.  
+Note: To prevent crafting progression data loss, such as heads learned in the recipe book, crafting recipes will still be loaded and visible. If you wish to remove crafting permanently, remove all craft sources from heads.yml.
+
+Example: `plugin-enabled: true`
+
+***
+### crafting
+Values: _true, false_  
+
+Description: Toggle crafting of heads with the SHAPED_CRAFT or SHAPELESS_CRAFT sources.
+Note: To prevent crafting progression data loss, such as heads learned in the recipe book, crafting recipes will still be loaded and visible. If you wish to remove crafting permanently, remove all craft sources from heads.yml.
+
+Example: `crafting: true`
+
+***
+### drops
+Values: _true, false_  
+
+Description: Toggle head drops from all drop source types.
+
+Example: `drops: true`
+***
+### playerless-drop-events
+Values: _true, false_  
+
+Description: Allow heads to drop without any involvement from players (e.g, drops from mobs burning to death).  
+As these events occur without players being present, no permission check is performed. As such, if you're disabling the DropHeads permission for some roles, I recommend disabling this otherwise they will be able to utilise these events to get heads.
+
+Example: `playerless-drop-events: true`
+***
+### learn-recipes-from-wiki
+Values: _true, false_  
+
+Description: Add recipes to the player's recipe book when viewed in the wiki command for easier reference when crafting.
+
+Example: `learn-recipes-from-wiki: true`
+***
+### update-notifications
+Values: _true, false_  
+
+Description: Toggle new version notifications that appear for OPs when they join the server.
+
+Example: `update-notifications: true`
+***
+### drop-sources
+Values: _true, false_  
+
+Description: Toggles whether certain drop source types are enabled or disabled for all heads.
+
+Example:
+```
+drop-sources:
+  mine-drop: true
+  brew-drop: false
+```
