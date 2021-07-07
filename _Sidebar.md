@@ -6,7 +6,7 @@
 * [Permissions](https://github.com/Zazsona/DecorHeads/wiki/Permissions)
 
 ## Heads
-* The Basics
+* [The Basics](https://github.com/Zazsona/DecorHeads/wiki/The-Basics)
 ### Source Types
 * Mine Drop
 * Brew Drop
