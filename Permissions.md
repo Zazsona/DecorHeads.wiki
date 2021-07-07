@@ -4,31 +4,31 @@ DecorHeads offers multiple permissions to control what players can do on your se
 ## Permissions
 ### Drop Heads
 Permission Tag: `decorheads.dropheads`  
-Default: All Players
+Default: All Players  
 Description: Allows heads to drop from this player's actions.
 
 ***
 ### Craft Heads
 Permission Tag: `decorheads.craftheads`  
-Default: All Players
+Default: All Players  
 Description: Allows the player to use recipes to craft heads.
 ***
 ### Wiki
 Permission Tag: `decorheads.wiki`  
-Default: All Players
+Default: All Players  
 Description: Allows the player to use the heads wiki command, allowing them to list available heads, preview head appearances, and browse head sources.
 ***
 ### Spawn Heads
 Permission Tag: `decorheads.spawnheads`  
-Default: OPs
+Default: OPs  
 Description: Allows the player to freely spawn heads via command.
 ***
 ### Config
 Permission Tag: `decorheads.config`  
-Default: OPs
+Default: OPs  
 Description: Allows the player to modify the plugin config.
 ***
 ### Wildcard
 Permission Tag: `decorheads.*`  
-Default: OPs
+Default: OPs  
 Description: Grants all DecorHeads permissions.
