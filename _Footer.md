@@ -1,1 +1,1 @@
-Still lost? Feel free to [message me](https://twitter.com/Zazsona) with any questions!
+Still lost? Feel free to [tweet me](https://twitter.com/Zazsona) with any questions!
