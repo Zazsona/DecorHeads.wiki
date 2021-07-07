@@ -70,4 +70,8 @@ biomes:
 - Desert_Hills
 - Desert_Lakes
 ```
-
+***
+### Event Invoker
+Tag: `event-invoker`  
+Description: Sets the whether the kill should be performed by a player or the environment  
+Example: `event-invoker: Player` or `event-invoker: Environment`
