@@ -8,7 +8,7 @@
 ## Heads
 * [The Basics](https://github.com/Zazsona/DecorHeads/wiki/The-Basics)
 ### Source Types
-* Mine Drop
+* [Mine Drop](https://github.com/Zazsona/DecorHeads/wiki/Mine-Drop)
 * Brew Drop
 * Smelt Drop
 * Craft Drop
