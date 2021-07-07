@@ -1,5 +1,6 @@
 ## About
-Heads with this source type drop as a by-product when players brew items in a Brewing Stand.
+Heads with this source type drop as a by-product when players brew items in a Brewing Stand.  
+When applying the DropHeads permission, the last player to stock the Brewing Stand is classed as the owner.
 
 ## Specification
 Source Type Key: `BREW_DROP`  
