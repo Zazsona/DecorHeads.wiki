@@ -9,10 +9,10 @@
 * [The Basics](https://github.com/Zazsona/DecorHeads/wiki/The-Basics)
 ### Source Types
 * [Mine Drop](https://github.com/Zazsona/DecorHeads/wiki/Mine-Drop)
-* Brew Drop
-* Smelt Drop
-* Craft Drop
-* Entity Death Drop
-* Player Death Drop
-* Shapeless Craft
-* Shaped Craft
+* [Brew Drop](https://github.com/Zazsona/DecorHeads/wiki/Brew-Drop)
+* [Smelt Drop](https://github.com/Zazsona/DecorHeads/wiki/Smelt-Drop)
+* [Craft Drop](https://github.com/Zazsona/DecorHeads/wiki/Craft-Drop)
+* [Entity Death Drop](https://github.com/Zazsona/DecorHeads/wiki/Entity-Death-Drop)
+* [Player Death Drop](https://github.com/Zazsona/DecorHeads/wiki/Player-Death-Drop)
+* [Shapeless Craft](https://github.com/Zazsona/DecorHeads/wiki/Shapeless-Craft)
+* [Shaped Craft](https://github.com/Zazsona/DecorHeads/wiki/Shaped-Craft)
