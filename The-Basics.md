@@ -45,6 +45,7 @@ For example, if we wanted to create a head that drops when mining dirt or sand w
     sources:
       my-drop-source:
         source-type: MINE_DROP
+        drop-rate: 50
         blocks:     # Start of blocks filter
         - DIRT
         - SAND
