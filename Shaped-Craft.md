@@ -12,7 +12,7 @@ Required Permissions: `decorheads.craftheads`
     texture: eyJ0ZXh0dXJlcyI6eyJTS0lOI...
     sources:
       my-drop-source:
-        source-type: SHAPELED_CRAFT
+        source-type: SHAPED_CRAFT
         ingredients:
         - OAK_PLANKS
         - PAPER
