@@ -1,0 +1,37 @@
+## About
+Heads with this source type drop as a by-product when players smelt items in Furnaces.  
+When applying the DropHeads permission, the last player to stock the Furnace is classed as the owner.
+
+## Specification
+Source Type Key: `SMELT_DROP`  
+Required Permissions: `decorheads.dropheads`  
+
+## Example
+```
+  myhead:
+    name: My Head
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOI...
+    sources:
+      my-drop-source:
+        source-type: SMELT_DROP
+        drop-rate: 50
+```
+
+## Required Filters
+
+### Drop Rate
+Tag: `drop-rate`  
+Description: Sets the drop rate (as a percentage) for the head to drop. Supports decimal values.  
+Example: `drop-rate: 1.5`
+
+## Optional Filters
+
+### Recipe Results
+Tag: `recipe-results`  
+Description: Sets the resulting item that needs to be smelted for a head to drop  
+Example:
+```
+recipe-results:
+- COOKED_BEEF
+- COOKED_CHICKEN
+```
