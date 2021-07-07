@@ -1,5 +1,6 @@
 ## About
-Heads with this source type can drop when a player breaks a block. Players in Creative Mode will not drop heads when breaking blocks.
+Heads with this source type can drop whenever a player breaks a block.  
+Players in Creative Mode will not drop heads when breaking blocks.
 
 ## Specification
 Source Type Key: `MINE_DROP`  
