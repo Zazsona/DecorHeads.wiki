@@ -22,6 +22,7 @@ To set how the head drops in the world, we can add _multiple_ sources, covering 
 All sources must be inside the **sources** category inside a head, and like heads, each source has two required attributes: **Key** and **Source Type**.
 * Key - A unique identifier for the source. This cannot match other sources _within the head_ or contain spaces.
 * Source Type - The method used to get the head, such as mining a block, killing an entity, or crafting. You can find a list of source types on the page index to the right.
+(Note: Some source types may require additional attributes)
 
 Example:
 ```
@@ -51,3 +52,5 @@ For example, if we wanted to create a head that drops when mining dirt or sand w
         - DIAMOND_SHOVEL
         - NETHERITE_SHOVEL
 ```
+## The Player Head
+The _player_ head is unique, in that it drops the head of killed players. Because of this however, only the PLAYER_DEATH_DROP source type is supported. Multiple drops with this source type can still be added however, and all PLAYER_DEATH_DROP filters are supported.
