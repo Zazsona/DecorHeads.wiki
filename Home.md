@@ -6,6 +6,7 @@ This Wiki details the configuration of the plugin, including the ability to add 
 ## Download
 DecorHeads is available on:
 - [Bukkit](https://dev.bukkit.org/projects/decorheads)
+- [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/decorheads)
 - [Spigot](https://www.spigotmc.org/resources/decorheads.88633/)
 
 ## Contact
