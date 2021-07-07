@@ -2,8 +2,8 @@
 * [Home](https://github.com/Zazsona/DecorHeads/wiki)
 
 ## Configuration
-* Plugin Config
-* Permissions
+* [Plugin Config](https://github.com/Zazsona/DecorHeads/wiki/Plugin-Config)
+* [Permissions](https://github.com/Zazsona/DecorHeads/wiki/Permissions)
 
 ## Heads
 * The Basics
