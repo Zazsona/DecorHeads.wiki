@@ -8,7 +8,7 @@ All of the settings are listed below, along with the supported values and a shor
 ### plugin-enabled  
 Values: _true, false_  
 
-Description: Global plugin toggle, this will prevent any heads from dropping, and attempting to craft a head will fail, however commands can still be used.  
+Description: Global plugin toggle, when set to false, this will disable both crafting and head drops, overriding the two individual settings. Regardless of state, commands will still be usable.
 Note: To prevent crafting progression data loss, such as heads learned in the recipe book, crafting recipes will still be loaded and visible. If you wish to remove crafting permanently, remove all craft sources from heads.yml.
 
 Example: `plugin-enabled: true`
