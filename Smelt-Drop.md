@@ -35,3 +35,16 @@ recipe-results:
 - COOKED_BEEF
 - COOKED_CHICKEN
 ```
+
+***
+### Weather
+Tag: `weather`  
+Description: Sets the weather the smelting block must be in for a head to drop.
+Example:
+```
+weather:
+- CLEAR
+- RAIN
+- THUNDER
+- SNOW
+```
