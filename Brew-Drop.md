@@ -37,7 +37,17 @@ Example:
 recipe-results:
 - POTION
 ```
-
+***
+### Biomes
+Tag: `biomes`  
+Description: Sets the biomes the stand must be in for a head to drop.
+Example:
+```
+biomes:
+- Desert
+- Desert_Hills
+- Desert_Lakes
+```
 ***
 ### Weather
 Tag: `weather`  
