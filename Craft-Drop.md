@@ -58,3 +58,14 @@ weather:
 - THUNDER
 - SNOW
 ```
+***
+### Worlds
+Tag: `worlds`  
+Description: Sets the worlds crafting must be done in for a head to drop. These are identified by level name (normally the same as the folder)
+Example:
+```
+worlds:
+- world
+- world_nether
+- world_the_end
+```
