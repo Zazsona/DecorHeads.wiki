@@ -35,7 +35,17 @@ recipe-results:
 - OAK_STAIRS
 - OAK_SLAB
 ```
-
+***
+### Biomes
+Tag: `biomes`  
+Description: Sets the biomes the biome must be done in for a head to drop.
+Example:
+```
+biomes:
+- Desert
+- Desert_Hills
+- Desert_Lakes
+```
 ***
 ### Weather
 Tag: `weather`  
