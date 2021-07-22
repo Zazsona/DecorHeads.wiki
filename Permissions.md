@@ -28,6 +28,11 @@ Permission Tag: `decorheads.config`
 Default: OPs  
 Description: Allows the player to modify the plugin config.
 ***
+### Notify Updates
+Permission Tag: `decorheads.notifyupdates`  
+Default: OPs  
+Description: Notifies the player on login if a DecorHeads update is available, if enabled in the config.
+***
 ### Wildcard
 Permission Tag: `decorheads.*`  
 Default: OPs  
