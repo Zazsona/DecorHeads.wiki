@@ -61,3 +61,15 @@ biomes:
 - Desert_Lakes
 ```
 
+***
+### Weather
+Tag: `weather`  
+Description: Sets the weather the block must be in for a head to drop.
+Example:
+```
+weather:
+- CLEAR
+- RAIN
+- THUNDER
+- SNOW
+```
