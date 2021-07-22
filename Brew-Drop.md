@@ -37,3 +37,16 @@ Example:
 recipe-results:
 - POTION
 ```
+
+***
+### Weather
+Tag: `weather`  
+Description: Sets the weather the stand must be in for a head to drop.
+Example:
+```
+weather:
+- CLEAR
+- RAIN
+- THUNDER
+- SNOW
+```
