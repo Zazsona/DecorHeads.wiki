@@ -38,7 +38,7 @@ recipe-results:
 ***
 ### Biomes
 Tag: `biomes`  
-Description: Sets the biomes the biome must be done in for a head to drop.
+Description: Sets the biomes crafting must be done in for a head to drop.
 Example:
 ```
 biomes:
