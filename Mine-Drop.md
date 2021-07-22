@@ -1,5 +1,5 @@
 ## About
-Heads with this source type can drop whenever a player breaks a block.  
+Heads with this source type can drop whenever a player breaks a block, using Fortune enchantments can even increase the number dropped!
 Players in Creative Mode will not drop heads when breaking blocks.
 
 ## Specification
