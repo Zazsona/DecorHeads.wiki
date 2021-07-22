@@ -61,7 +61,7 @@ weather:
 ***
 ### Worlds
 Tag: `worlds`  
-Description: Sets the worlds the smelting block must be in for a head to drop. These are identified by level name (normally the same as the folder)
+Description: Sets the worlds the smelting block must be in for a head to drop. These are identified by level name (normally the same as the folder and case-sensitive)  
 Example:
 ```
 worlds:
