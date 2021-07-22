@@ -35,3 +35,16 @@ recipe-results:
 - OAK_STAIRS
 - OAK_SLAB
 ```
+
+***
+### Weather
+Tag: `weather`  
+Description: Sets the weather crafting must be done in for a head to drop.
+Example:
+```
+weather:
+- CLEAR
+- RAIN
+- THUNDER
+- SNOW
+```
