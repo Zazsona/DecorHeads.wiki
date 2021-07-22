@@ -46,11 +46,15 @@ Description: Add recipes to the player's recipe book when viewed in the wiki com
 Example: `learn-recipes-from-wiki: true`
 ***
 ### update-notifications
-Values: _true, false_  
+Values: _disabled, patch, minor, major_  
 
-Description: Toggle new version notifications that appear for OPs when they join the server.
+Description: Sets new version notifications that appear for OPs when they join the server.  
+- Disabled - No notifications  
+- Patch - Notifications for all updates  
+- Minor - Notifications for feature and Minecraft version updates (Default)  
+- Major - Notifications for complete overhaul updates (May never occur)  
 
-Example: `update-notifications: true`
+Example: `update-notifications: minor`
 ***
 ### drop-sources
 Values: _true, false_  
