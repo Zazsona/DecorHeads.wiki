@@ -1,5 +1,5 @@
 ## About
-Heads with this source type can drop whenever an entity dies.  
+Heads with this source type can drop whenever an entity dies, using weapons enchanted with Looting increases the chance of a drop.  
 
 ## Specification
 Source Type Key: `ENTITY_DEATH_DROP`  
