@@ -3,13 +3,13 @@ DecorHeads supports adding your own heads, modifying the default ones, or removi
 
 ## Getting Started
 All heads must be under the **heads** category, and have three required attributes: **Key**, **Name**, and **Texture**.  
-* Key - A unique identifier for a head. This cannot match any other heads or contain spaces.  
-* Name - The name for the head seen in-game. This can contain spaces.  
+* Key - A unique identifier for a head. This cannot contain spaces or match any other head keys.  
+* Name - The name for the head seen in-game. This can contain spaces, but should not match other names.  
 * Texture: The Base64 encoded texture for the head skin, same as you'd use when using a /give command.  
 
 Example:
 ```
-  myhead:  # Key
+  my-head:  # Key
     name: My Head   # Name
     texture: eyJ0ZXh0dXJlcyI6eyJTS0lOI... #texture
 ```
@@ -26,7 +26,7 @@ All sources must be inside the **sources** category inside a head, and like head
 
 Example:
 ```
-  myhead:
+  my-head:
     name: My Head
     texture: eyJ0ZXh0dXJlcyI6eyJTS0lOI...
     sources:
@@ -39,7 +39,7 @@ Source filters allow for setting extra conditions to how heads can drop. The eff
 For example, if we wanted to create a head that drops when mining dirt or sand with a diamond or netherite shovel, we can use the _blocks_ and _tools_ filters:
 
 ```
-  myhead:
+  my-head:
     name: My Head
     texture: eyJ0ZXh0dXJlcyI6eyJTS0lOI...
     sources:
