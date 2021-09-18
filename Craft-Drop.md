@@ -36,6 +36,33 @@ recipe-results:
 - OAK_SLAB
 ```
 ***
+### Recipe Ingredients
+Tag: `recipe-ingredients`  
+Description: Sets the ingredients required in a crafting recipe to drop heads. 
+Example:
+```
+recipe-ingredients:
+- BIRCH_PLANKS
+- BIRCH_LOG
+```
+In the above example, all items crafted using either birch planks OR birch logs can drop the head.  
+However, it also also possible to set multiple items that must be included in a recipe's ingredients by providing a list in the list:
+```
+recipe-ingredients:
+- - SPRUCE_PLANKS
+  - SPRUCE_LOG
+```
+Now, a head will only drop if both spruce planks AND spruce logs are used.  
+You can combine these two systems for infinite combinations:
+```
+recipe-ingredients:
+- BIRCH_PLANKS
+- BIRCH_LOG
+- - SPRUCE_PLANKS
+  - SPRUCE_LOG 
+```
+Our head will now have a chance to drop when crafting with: birch planks OR birch logs OR spruce planks AND spruce logs.
+***
 ### Biomes
 Tag: `biomes`  
 Description: Sets the biomes crafting must be done in for a head to drop.
