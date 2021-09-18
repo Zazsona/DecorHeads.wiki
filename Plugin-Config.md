@@ -56,6 +56,14 @@ Description: Sets new version notifications that appear for OPs when they join t
 
 Example: `update-notifications: minor`
 ***
+### head-meta-patcher
+Values: _true, false_  
+
+Description: The patcher attempts to restore DecorHeads metadata/lore that has been lost as a result of plugin bugs or invalid configs.  
+In very, very select circumstances, if enabled, this may overwrite lore from other plugins' heads.
+
+Example: `head-meta-patcher: true`
+***
 ### drop-sources
 Values: _true, false_  
 
